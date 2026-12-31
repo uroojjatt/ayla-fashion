@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist | AYLA FASHION</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">AYLA <span>FASHION</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#collection">Collection</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="wishlist.html" class="bag">
+            Wishlist ♥ <span id="wishlist-count">0</span>
+        </a>
+
+        <a href="cart.html" class="bag">
+            Shopping Bag <span id="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<main class="wishlist-page">
+
+    <h1>My Wishlist ♥</h1>
+
+    <p>Your favourite styles, saved in one place.</p>
+
+    <div id="wishlist-items"></div>
+
+    <div id="empty-wishlist" class="empty-wishlist" hidden>
+        <h2>Your Wishlist is Empty</h2>
+        <p>You haven't saved any favourite suits yet.</p>
+        <a href="index.html#collection" class="main-btn">
+            EXPLORE COLLECTION
+        </a>
+    </div>
+
+    <a href="index.html#collection" class="continue-link">
+        Continue Shopping
+    </a>
+
+</main>
+
+<footer>
+    <h2>AYLA FASHION</h2>
+    <p>Elegance in Every Thread.</p>
+    <p>© 2026 AYLA FASHION. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

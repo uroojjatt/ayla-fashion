@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed | AYLA FASHION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">AYLA <span>FASHION</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#collection">Collection</a>
+    </nav>
+</header>
+
+<main class="confirmation-page">
+    <div class="confirmation-card">
+        <div class="confirmation-icon">✓</div>
+        <p class="eyebrow">AYLA FASHION</p>
+        <h1>Thank You for Your Order!</h1>
+        <p class="confirmation-message">
+            Your demo order has been successfully placed.
+        </p>
+
+        <div class="confirmation-details">
+            <p><strong>Customer:</strong> <span id="confirm-name"></span></p>
+            <p><strong>City:</strong> <span id="confirm-city"></span></p>
+            <p><strong>Delivery Address:</strong> <span id="confirm-address"></span></p>
+            <p><strong>Payment:</strong> Cash on Delivery</p>
+            <p class="confirmation-total"><strong>Order Total:</strong> <span id="confirm-total"></span></p>
+        </div>
+
+        <a href="index.html" class="main-btn">CONTINUE SHOPPING</a>
+    </div>
+</main>
+
+<footer>
+    <h2>AYLA FASHION</h2>
+    <p>Elegance in Every Thread.</p>
+    <p>© 2026 AYLA FASHION. All rights reserved.</p>
+</footer>
+
+<script>
+const order = JSON.parse(localStorage.getItem("aylaLastOrder"));
+
+if (order) {
+    document.getElementById("confirm-name").textContent = order.name;
+    document.getElementById("confirm-city").textContent = order.city;
+    document.getElementById("confirm-address").textContent = order.address;
+    document.getElementById("confirm-total").textContent = "Rs. " + order.total.toLocaleString("en-PK");
+} else {
+    document.querySelector(".confirmation-card").innerHTML = `
+        <h1>No Recent Order Found</h1>
+        <p>Please visit our collection to start shopping.</p>
+        <a href="index.html" class="main-btn">GO TO HOME</a>
+    `;
+}
+</script>
+
+</body>
+</html>

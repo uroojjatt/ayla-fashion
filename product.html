@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | AYLA FASHION</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">AYLA <span>FASHION</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#collection">Collection</a>
+        <a href="index.html#about">About</a>
+    </nav>
+    <a href="cart.html" class="bag">
+        Shopping Bag <span id="cart-count">0</span>
+    </a>
+</header>
+
+<main class="product-detail-page">
+    <div class="detail-gallery">
+        <img id="detail-image" src="" alt="Selected lawn suit">
+    </div>
+
+    <div class="detail-information">
+        <p class="eyebrow">AYLA FASHION COLLECTION</p>
+        <h1 id="detail-name">Product Name</h1>
+        <p class="detail-price" id="detail-price"></p>
+
+        <div class="detail-field">
+            <label for="size-select">Select Size</label>
+            <select id="size-select">
+                <option value="">Choose size</option>
+                <option value="Small">Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+                <option value="XL">XL</option>
+            </select>
+        </div>
+
+        <div class="detail-field">
+            <label for="color-select">Select Colour</label>
+            <select id="color-select">
+                <option value="">Choose colour</option>
+                <option value="Beige">Beige</option>
+                <option value="Brown">Brown</option>
+                <option value="Black">Black</option>
+                <option value="Maroon">Maroon</option>
+            </select>
+        </div>
+
+        <div class="detail-field">
+            <label for="detail-quantity">Quantity</label>
+            <input type="number" id="detail-quantity"
+                value="1" min="1" max="10">
+        </div>
+
+        <button id="detail-add-btn" class="main-btn detail-add-btn">
+            ADD TO BAG
+        </button>
+
+        <div class="product-description">
+            <h3>Product Description</h3>
+            <p>
+                Discover elegant Pakistani lawn fashion with AYLA FASHION.
+                A beautiful style for your wardrobe.
+            </p>
+            <p>Fabric: Lawn</p>
+            <p>Brand: AYLA FASHION</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <h2>AYLA FASHION</h2>
+    <p>Elegance in Every Thread.</p>
+    <p>© 2026 AYLA FASHION. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

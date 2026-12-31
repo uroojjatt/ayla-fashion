@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag | AYLA FASHION</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">AYLA <span>FASHION</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#collection">Collection</a>
+    </nav>
+    <a href="cart.html" class="bag">
+        Shopping Bag <span id="cart-count">0</span>
+    </a>
+</header>
+
+<main class="cart-page">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h1>Shopping Bag</h1>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div id="empty-cart" class="empty-cart" hidden>
+        <h2>Your shopping bag is empty</h2>
+        <p>Discover something beautiful from our collection.</p>
+        <a href="index.html#collection" class="main-btn">
+            CONTINUE SHOPPING
+        </a>
+    </div>
+
+    <section id="cart-summary" class="cart-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-line">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">Rs. 0</span>
+        </div>
+        <div class="summary-line">
+            <span>Delivery</span>
+            <span>Calculated later</span>
+        </div>
+        <div class="summary-line grand-total">
+            <span>Total</span>
+            <span id="cart-total">Rs. 0</span>
+        </div>
+        <button id="checkout-btn" class="main-btn checkout-btn">
+            PROCEED TO CHECKOUT
+        </button>
+        <a href="index.html#collection" class="continue-link">
+            Continue Shopping
+        </a>
+    </section>
+
+    <section id="checkout-form-section" class="cart-summary" hidden>
+        <h2>Delivery Information</h2>
+
+        <form id="checkout-form">
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" required placeholder="Enter your full name">
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone" required placeholder="03XXXXXXXXX" pattern="03[0-9]{9}">
+
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email" placeholder="Enter your email">
+
+            <label for="customer-city">City</label>
+            <input type="text" id="customer-city" required placeholder="Enter your city">
+
+            <label for="customer-address">Complete Delivery Address</label>
+            <textarea id="customer-address" required placeholder="House number, street and area"></textarea>
+
+            <label for="payment-method">Payment Method</label>
+            <select id="payment-method" required>
+                <option value="cod">Cash on Delivery</option>
+            </select>
+
+            <button type="submit" class="main-btn">
+                PLACE ORDER
+            </button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <h2>AYLA FASHION</h2>
+    <p>Elegance in Every Thread.</p>
+    <p>© 2026 AYLA FASHION. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
